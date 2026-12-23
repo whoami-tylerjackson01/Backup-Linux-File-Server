@@ -892,7 +892,7 @@ This project represents the third stage of my expanding home lab infrastructure.
 ## Project Navigation
 
 <p align="center">
-<a href="PREVIOUS_PROJECT_URL">⬅ Previous Project: Backrooms.local Small Office Project | Active Directory Home Lab</a><br>
-<a href="NEXT_PROJECT_URL">Next Project: Hybrid Cloud Identity and Access Management ➡</a><br>
-<a href="placeholder">⬅ Return to Main Portfolio</a>
+<a href="https://github.com/whoami-tylerjackson01/Backrooms.local-Small-Office-AD-Home-Lab/blob/main/README.md">⬅ Previous Project: Backrooms.local Small Office Project | Active Directory Home Lab</a><br>
+<a href="https://github.com/whoami-tylerjackson01/Hybrid-Cloud-Identity-and-Access-Management">Next Project: Hybrid Cloud Identity and Access Management ➡</a><br>
+<a href="https://github.com/whoami-tylerjackson01/Hybrid-Cloud-Identity-and-Access-Management">⬅ Return to Main Portfolio</a>
 </p>
